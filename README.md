@@ -32,6 +32,27 @@ under that account in this browser only.
 - You can make more than one account in the same browser. Each account keeps its
 own data. Use **Sign out** on the profile page to switch between them.
 
+### Sign in with Google
+
+Google sign-in needs a free client ID from your own Google account. It is
+already built in, and stays off until you add the ID:
+
+1. Open <https://console.cloud.google.com/apis/credentials> and pick or create a
+   project.
+2. Click **Create credentials**, then **OAuth client ID**, then **Web
+   application**.
+3. Under **Authorized JavaScript origins**, add these lines:
+   - `https://yashascmgowda.github.io`
+   - `http://localhost:4173`
+   - `http://127.0.0.1:4173`
+4. Copy the client ID, which ends in `.apps.googleusercontent.com`.
+5. Open `index.html` and paste it into the `google-signin-client_id` meta tag.
+
+After that, **Continue with Google** appears above the email form. A Google
+address that matches an email account opens that same account and its data.
+Until the ID is added, the sign-in screen says that Google sign-in is not set up
+yet.
+
 ## Download the files
 
 1. Tap the green **Code** button on this page.
@@ -70,3 +91,5 @@ Then open `http://127.0.0.1:8000`.
 - Accounts are local to one browser. They are not a server login, so anyone who
   can read that browser's saved data can read the diary. Do not keep sensitive
   information in it.
+- Google sign-in proves which Google account you used. It does not move your data
+  to another phone or browser, because there is still no server.
