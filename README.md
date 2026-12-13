@@ -4,7 +4,7 @@ Nourish is a small, private health and nutrition app. Log meals, water, movement
 and sleep. Scan a meal photo. Search foods from around the world. See how your
 day adds up.
 
-All data stays in your own browser. There is no account and no server.
+Each person signs in with their own account. All data stays in the browser on that device, and there is no server.
 
 ## Use the app
 
@@ -20,6 +20,17 @@ Open this link on your phone:
   **Add to Home Screen**.
 
 The app then opens full screen, and your saved foods work without a connection.
+
+## Your account
+
+When you open Nourish for the first time, it asks you to create an account with
+your name, an email and a password. Your diary, targets and favourites are saved
+under that account in this browser only.
+
+- Sign in again on the same browser to get your data back.
+- A different browser or phone starts with an empty diary.
+- You can make more than one account in the same browser. Each account keeps its
+own data. Use **Sign out** on the profile page to switch between them.
 
 ## Download the files
 
@@ -56,3 +67,6 @@ Then open `http://127.0.0.1:8000`.
 - The photo scanner knows 101 common dishes. It suggests a match; you confirm it.
 - Packaged products come from Open Food Facts and are entered by contributors.
 - Your diary lives in one browser. Clearing browser data deletes it.
+- Accounts are local to one browser. They are not a server login, so anyone who
+  can read that browser's saved data can read the diary. Do not keep sensitive
+  information in it.
